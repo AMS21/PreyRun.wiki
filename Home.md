@@ -12,7 +12,7 @@ Open the console (*ctrl* + *alt* + *^*) and type `pr_hud_timer 1` and hit *ENTER
 
 Setting `pr_timer_autostart` and `pr_timer_autostop` to 1 will automaticly start and stop the timer on run start and end which is defined by `pr_timer_methode`.
 
-##Starting a RTA run
+##Starting an RTA run
 - Set `pr_timer_methode` to `0`
 - Set `pr_timer_autostart` and `pr_timer_autostop` to `1`
 - If you had your timer running you shoud reset it with `pr_timer_reset`
