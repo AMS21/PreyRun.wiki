@@ -16,7 +16,7 @@ Setting `pr_timer_autostart` and `pr_timer_autostop` to 1 will automaticly start
 - Set `pr_timer_methode` to `0`
 - Set `pr_timer_autostart` and `pr_timer_autostop` to `1`
 - If you had your timer running you shoud reset it with `pr_timer_reset`
-- Load a savegame which is **BEFORE** you gain control control over tommy. You can use [this](http://www.file-upload.net/download-12027635/RunStart.rar.html) savegame if you want
+- Load a savegame which is **BEFORE** you gain control over tommy. You can use [this](http://www.file-upload.net/download-12027635/RunStart.rar.html) savegame if you want
 
 To simplify this process you coud use a reset bind which coud look something like this:
 
