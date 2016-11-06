@@ -1,4 +1,4 @@
-List of PreyRun's console commands and variables for PreyRun version **1.0.4**.
+List of console commands and variables for PreyRun version **1.0.4**.
 
 == General
 pr_autopause::
