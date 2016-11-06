@@ -1,4 +1,4 @@
-List of PreyRun's console commands and variables.
+List of PreyRun's console commands and variables for PreyRun version **1.0.4**.
 
 == General
 pr_autopause::
@@ -42,7 +42,7 @@ Displays what ever is set in `pr_hud_custom_text`.
 pr_hud_distance::
 Displays the distance from your viewpoint to what ever your aiming at.
 
-pr_hud_entityinfo"::
+pr_hud_entityinfo::
 Displays information (health, maximum health, name) of the entity aimed at.
 
 pr_hud_health::
@@ -90,14 +90,14 @@ pr_preysplit::
 If set to **1** will eneable support for interaction with PreySplit.
 
 pr_preysplit_update::
-The time in milliseconds PreyRun shoud wait before update the game timer of PreySplit again, note that this is only for displaying the current game time the splits will always be acurate.
+The time in milliseconds PreyRun shoud wait before updating the game timer of LiveSplit again, note that this is only for displaying the current game time the splits will always be acurate.
 
 pr_preysplit_split::
 Tell PreySplit to do a custom split.
 
 == Autocommandzone
 pr_autocmd_add <StartX> <StartY> <StartZ> <EndX> <EndY> <EndZ> <Commands to execute>::
-Creates a new autocommandzone with the specified start and end point. When the player enters this zone `<Commands to exeute>` will executed. Multiple commands must be seperated a `;`.
+Creates a new autocommandzone with the specified start and end point. When the player enters this zone `<Commands to exeute>` will be executed. Multiple commands must be seperated a `;`.
 
 pr_autocmd_clear::
 This command will remove all autocommandzones. (Will be automaticly executed on map change)
@@ -106,10 +106,10 @@ pr_autocmd_edit <Index> <StartX> <StartY> <StartZ> <EndX> <EndY> <EndZ> <Command
 Allows you edit a autocommandzone. Index can be retrieved by `pr_autocmd_list`.
 
 pr_autocmd_list::
-Lists all autocommandzones with index, start point, end point, commands to execute.
+Lists all autocommandzones with index, start point, end point and commands to execute.
 
 pr_autocmd_remove::
-Removes an autocommandzone by index. The Index can be trieved from `pr_autocmd_list`
+Removes an autocommandzone by index. The index can be trieved from `pr_autocmd_list`
 
 pr_autocmd_show::
 If set to **1** displays all autocommandzones in game. (Note that `developer` must be set to **1**)
