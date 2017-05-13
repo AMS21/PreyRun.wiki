@@ -14,12 +14,12 @@ Setting `pr_timer_autostart` and `pr_timer_autostop` to 1 will automaticly start
 
 Setting `pr_disablejukeboxes` will mute all jukeboxes. Which shoud help if you plan to upload you runs to youtube especially if your living in Germany.
 
-## Starting an RTA run
+## Starting a RTA run
 - Set `pr_timer_methode` to `0`
 - Set `pr_timer_autostart` and `pr_timer_autostop` to `1`
 - If you had your timer running you shoud reset it with `pr_timer_reset`
-- Load a savegame which is **BEFORE** you gain control over tommy. You can use [this](http://www.file-upload.net/download-12027635/RunStart.rar.html) savegame if you want
+- Load a savegame which is **BEFORE** you gain control over tommy. You can use this [savegame](https://www.speedrun.com/saves/runstart_xxd0i.rar) if you want
 
-To simplify this process you coud use a reset bind which coud look something like this:
+To simplify this process you can use a reset bind which coud look something like this:
 
 `bind "o" "pr_autojump 0; pr_timer_autostart 1; pr_timer_autostop 1; pr_timer_methode 0; pr_timer_reset; loadgame runStart"`
