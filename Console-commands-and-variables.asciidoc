@@ -1,4 +1,4 @@
-List of console commands and variables for PreyRun version **1.0.4**.
+List of console commands and variables for PreyRun version **1.0.5**.
 
 == General
 pr_autopause::
@@ -6,6 +6,9 @@ If set to **1** it will set `pr_freeeze` to **1** after changing the map. This i
 
 pr_autojump::
 If set to **1** you automaticly jump when holding your jumpkey (_moveup).
+
+pr_disablejukeboxes::
+If set to **1** all jukeboxes will be muted. Helps with copyright issues.
 
 pr_reload::
 Will load the most recent made savegame during this session.
@@ -29,9 +32,10 @@ If set to **1** will backup the in-game timer every `pr_timer_backup_interval` m
 
 == HUD
 The following settings universally accept either 0 or 1 to control if the associated HUD element should be drawn.
+Most of them have *_x, *_y variables to control their location on the screen and *_r, *_g, *_b variables to change the colour.
 
 pr_hud::
-Controls whether the custom HUD elements should be drawn.
+Controls whether the custom PreyRun HUD elements should be drawn.
 
 pr_hud_ammo::
 Displays your ammo in numbers (White = loaded magazine, Yellow = empty magazine, Red = No ammo left)
@@ -39,38 +43,33 @@ Displays your ammo in numbers (White = loaded magazine, Yellow = empty magazine,
 pr_hud_custom::
 Displays what ever is set in `pr_hud_custom_text`.
 
+pr_hud_damage::
+Displays the damage you received.
+
+pr_hud_damage_style::
+Controls if only the last damage you received (**0**) shoud be displayed or in the last couple seconds (**1**).
+
 pr_hud_distance::
 Displays the distance from your viewpoint to what ever your aiming at.
 
 pr_hud_entityinfo::
 Displays information (health, maximum health, name) of the entity aimed at.
 
+pr_hud_entityinfo_
+
 pr_hud_health::
 Displays your current health and maximum health. (White above 25 HP, Yellow = below 25 HP, Red = dead, Grey = god mode)
 
-pr_hud_jumpseed::
+pr_hud_jumpspeed::
 Displays the speed recorded immediately after the previous jump.
+
+pr_hud_jumpspeed_style::
+**0** - Always display your jumpspeed.
+**1** - Display will fade out while on the ground.
+**2** - Only display while in the air.
 
 pr_hud_keys::
 Displays the the currently pressed movement keys. The style can be changed with `pr_hud_keys_style`.
-
-pr_hud_location::
-Displays your current position in the level.
-
-pr_hud_speedometer::
-Displays your current velocity.
-
-pr_hud_spiritpower::
-Displays your current and maximum spiritpower. Will be greyed out when not having the ability to spirit walk.
-
-pr_hud_timer::
-Displays a timer which can be controlled with `bxt_timer_*` commands.
-
-pr_hud_velocity::
-Displays detailed information about your velocity.
-
-pr_hud_viewangles::
-Displays your yaw, pitch and roll angles in degrees relative to the global axes
 
 pr_hud_keys_style::
 Select the style in which the pressed movement keys are displayed.
@@ -81,9 +80,30 @@ Select the style in which the pressed movement keys are displayed.
 **4** - At the right side of the screen, only pressed keys are displayed
 **5** - At the right side of the screen, pressed keys are white and not not pressed keys are grey
 
+pr_hud_location::
+Displays your current position in the level.
+
 pr_hud_location_methode::
 Select which position shoud be displayed in 'pr_hud_location'. **0** - Display eye (viewpoint) position (default)
 **1** - Display feet position
+
+pr_hud_speedometer::
+Displays your current velocity.
+
+pr_hud_spiritpower::
+Displays your current and maximum spiritpower. Will be greyed out when not having the ability to spirit walk.
+
+pr_hud_timer::
+Displays a timer which can be controlled with `pr_timer_*` commands.
+
+pr_hud_rtatimer::
+Same as 'pr_hud_timer' except it will display RTA instead of game time.
+
+pr_hud_velocity::
+Displays detailed information about your velocity.
+
+pr_hud_viewangles::
+Displays your yaw, pitch and roll angles in degrees relative to the global axes
 
 == LiveSplit / https://github.com/CppAndre/LiveSplit.PreySplit[PreySplit]
 pr_preysplit::
@@ -123,3 +143,6 @@ Sets your position to the specified coordinates.
 
 pr_ch_setpos_offset <dx> <dy> <dz>::
 Offsets your position by the specified amount. This is equivalent to adding `dx`, `dy`, and `dz` to the current position.
+
+pr_ch_setspiritpower <power>::
+Sets your current spirit power to the specified value.
