@@ -8,18 +8,18 @@ Welcome to the PreyRun wiki!
 - Your folders shoud look something like [this](https://imgur.com/a/4SxWX)
 
 ## Useful stuff
-Open the console (*ctrl* + *alt* + *^*) and type `pr_hud_timer 1` and hit *ENTER* now when you load a map you shoud see the in-game timer, you can control the timer with `pr_timer_start`, `pr_timer_stop` and `pr_timer_reset`.
+Open the console (*ctrl* + *alt* + *^*) and type `pr_hud_timer 1` and hit *ENTER* now when you load a map you should see the in-game timer, you can control the timer with `pr_timer_start`, `pr_timer_stop` and `pr_timer_reset`.
 
-Setting `pr_timer_autostart` and `pr_timer_autostop` to 1 will automaticly start and stop the timer on run start and end which is defined by `pr_timer_methode`.
+Setting `pr_timer_autostart` and `pr_timer_autostop` to 1 will automatically start and stop the timer on run start and end which is defined by `pr_timer_methode`.
 
-Setting `pr_disablejukeboxes` will mute all jukeboxes. Which shoud help if you plan to upload you runs to youtube especially if your living in Germany.
+Setting `pr_disablejukeboxes` will mute all jukeboxes. Which should help if you plan to upload you runs to Youtube especially if your living in Germany.
 
-## Starting a RTA run
+## Starting an RTA run
 - Set `pr_timer_methode` to `0`
 - Set `pr_timer_autostart` and `pr_timer_autostop` to `1`
-- If you had your timer running you shoud reset it with `pr_timer_reset`
-- Load a savegame which is **BEFORE** you gain control over tommy. You can use this [savegame](https://www.speedrun.com/saves/runstart_xxd0i.rar) if you want
+- If you had your timer running you should reset it with `pr_timer_reset`
+- Load a save game which is **BEFORE** you gain control over Tommy. You can use this [savegame](https://www.speedrun.com/saves/runstart_xxd0i.rar) if you want
 
-To simplify this process you can use a reset bind which coud look something like this:
+To simplify this process you can use a reset bind which could look something like this:
 
 `bind "o" "pr_autojump 0; pr_timer_autostart 1; pr_timer_autostop 1; pr_timer_methode 0; pr_timer_reset; loadgame runStart"`
